@@ -18,3 +18,6 @@ Azure AD, Intune, Docker, GitHub Actions, Vulnerability Management
 These labs are intended strictly for learning and authorized testing in isolated environments. Do **not** use any code or techniques here on systems you do not own or have written permission to test. Misuse may be illegal and unethical.***
 
 ** Pentest Labs**  - (https://g\ithub.com/jasondickey79/pentest-portfolio) - Practical Vulnerability assessment portfolio demonstrating reconnaissance, service discovery, exploitation techniques, and remediation guidance. Focus: network/web app testing, credential auditing, and post-exploitation analysis. Includes lab VMs, notes, and detailed writeups - for educational use and employer review.
+
+
+
