@@ -4,7 +4,7 @@
 <!--
 **jasondickey79/jasondickey79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-**Open tom work - DevOps | System Engineer | Infrastructure Automation**
+**Open to work - SOC Analyst | System Engineer | Infrastructure Automation**
 
 Tier 2/3 IT Specialist at VA | B.S. in Computer Science
 Linux, MacOS, Windows infrastructure | PowerShell & Python automation
